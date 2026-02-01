@@ -1,0 +1,9 @@
+/*
+this is simple java program.call this file helloworld.java.
+*/
+class helloworld{
+//your program begins with a call to main().
+public static void main(string args[]{
+system.out.println("hello world!");
+}
+}
